@@ -1,0 +1,30 @@
+# Root
+node_modules
+
+# Frontend build output
+doorstep-repair-service/dist/
+doorstep-repair-service/node_modules/
+doorstep-repair-service/*.zip
+doorstep-repair-service/*.7z
+doorstep-repair-service/apply_city_check.mjs
+doorstep-repair-service/insert_toast_ui.mjs
+doorstep-repair-service/insert_submit_guard.mjs
+
+# Backend
+doorstep-repair-service-backend/node_modules/
+doorstep-repair-service-backend/.env
+
+# Environment files
+.env
+*.env.production
+
+# Archives
+*.zip
+*.7z
+*.rar
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
